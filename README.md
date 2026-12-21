@@ -1,11 +1,11 @@
-# react-router-named-routes
+# @mani1124/react-router-named-routes
 
 Build URLs and navigate by route name with React Router. Define a route tree once, assign names to the routes you want to address, and use `href()` or a typed `useNavigate()` helper throughout your app. Nested route paths are combined automatically.
 
 ## Installation
 
 ```sh
-pnpm add react-router-named-routes
+pnpm add @mani1124/react-router-named-routes
 ```
 
 The package uses React and React Router. Import `createBrowserRouter`, `Link`, and `RouterProvider` from `react-router` as usual.
@@ -16,7 +16,7 @@ The route object API preserves literal route names in TypeScript, providing auto
 
 ```tsx
 import { createBrowserRouter, Link, RouterProvider } from "react-router";
-import { defineRoutes } from "react-router-named-routes";
+import { defineRoutes } from "@mani1124/react-router-named-routes";
 
 function ProjectPage() {
   return <h1>Project</h1>;
@@ -73,7 +73,7 @@ For JSX route trees, use the exported `NameRoute` marker inside `defineRoutes()`
 
 ```tsx
 import { createBrowserRouter } from "react-router";
-import { defineRoutes, NameRoute } from "react-router-named-routes";
+import { defineRoutes, NameRoute } from "@mani1124/react-router-named-routes";
 
 const app = defineRoutes(
   <NameRoute path="auth" element={<AuthLayout />}>

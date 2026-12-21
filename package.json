@@ -1,5 +1,5 @@
 {
-  "name": "react-router-named-routes",
+  "name": "@mani1124/react-router-named-routes",
   "version": "0.0.1",
   "description": "Type-safe named routes for React Router",
   "main": "./dist/index.js",
