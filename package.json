@@ -1,7 +1,15 @@
 {
   "name": "@mani1124/react-router-named-routes",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Type-safe named routes for React Router",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mani1124/react-router-named-routes.git"
+  },
+  "homepage": "https://github.com/Mani1124/react-router-named-routes#readme",
+  "bugs": {
+    "url": "https://github.com/Mani1124/react-router-named-routes/issues"
+  },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
